@@ -1,6 +1,6 @@
 ---
 title: "2026 Annual Review"
-description: "My real-world performance review for the past year (and why I haven't written much lately)."
+description: "My real-world performance review for the past year (and why I have not written much lately)."
 date: 2026-12-01
 parent: 'Writing'
 img_path: /img/writing/
